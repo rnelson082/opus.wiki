@@ -17,6 +17,7 @@
 ### 5. Student Data Visualization/Progress Tracker - instructor side
 - Shows students growth based on data submitted by the teacher.
 - Data will also help sort students into various categories (ie, "prepared for concert", "needs help", etc)
+- Customizable data to reflect the values unique to each teacher
 - Smooth, bug-free navigation
 - Adequate styling
 - Adequate and appropriate seeds to demonstrate the feature
@@ -30,7 +31,7 @@
 
 
 ### 7. Repertoire Auto-search
-- A feature on the student-side where they can type in a piece of music they are working on, and a search engine will display a Youtube recording and Wikipedia description.
+- A feature on the student-side where they can type in a piece of music they are working on, and a search engine will display a Youtube recording and Wikipedia description
 - Smooth, bug-free navigation
 - Adequate styling
 - Adequate and appropriate seeds to demonstrate the feature
