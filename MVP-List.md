@@ -9,13 +9,29 @@
 - Data includes parent_contact info, lesson schedule, school, repertoire w/ search feature
 - Students will have access to a much more diluted view of the Progress Tracker visualization
 - Will also come equipped with a metronome?
+- Smooth, bug-free navigation
+- Adequate styling
+- Adequate and appropriate seeds to demonstrate the feature
+
 
 ### 5. Student Data Visualization/Progress Tracker - instructor side
 - Shows students growth based on data submitted by the teacher.
 - Data will also help sort students into various categories (ie, "prepared for concert", "needs help", etc)
+- Smooth, bug-free navigation
+- Adequate styling
+- Adequate and appropriate seeds to demonstrate the feature
+
 
 ### 6. Email messages/Posts
 - Based on data, will send out emails with reminders and simple data that corresponds to the status of the student
+- Smooth, bug-free navigation
+- Adequate styling
+- Adequate and appropriate seeds to demonstrate the feature
+
 
 ### 7. Repertoire Auto-search
 - A feature on the student-side where they can type in a piece of music they are working on, and a search engine will display a Youtube recording and Wikipedia description.
+- Smooth, bug-free navigation
+- Adequate styling
+- Adequate and appropriate seeds to demonstrate the feature
+
