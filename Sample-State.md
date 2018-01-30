@@ -45,8 +45,5 @@
    ui: { loading: true/false }
    errors: {
      session: ["wrong password or username"],
-     project: ["please give your project a name"],
-     reward: ["reward must have a name"],
-     pledges: ["pledge amount must be greater than 0"]
    }
 }
