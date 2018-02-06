@@ -14,7 +14,7 @@
 - Adequate and appropriate seeds to demonstrate the feature
 
 
-### 5. Student Data Visualization/Progress Tracker - instructor side
+### 5. Ratings: Student Data Visualization/Progress Tracker - instructor side
 - Shows students growth based on data submitted by the teacher.
 - Data will also help sort students into various categories (ie, "prepared for concert", "needs help", etc)
 - Customizable data to reflect the values unique to each teacher
