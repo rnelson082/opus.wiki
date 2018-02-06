@@ -21,6 +21,8 @@
 - `Repertoire Search` 
   - `Repertoire Index` 
   - `Repertoire Index Item`
-
+- `Rating container`
+  - `Rating Index`
+  - `Rating Index Item`
 
  
