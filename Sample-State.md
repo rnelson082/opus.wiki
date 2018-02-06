@@ -13,7 +13,7 @@
          has_paid: false, 
          schedule: "Wednesdays: 3pm",
          stats: {
-             TBD (visible to teacher only)
+             
          },
          repertoire: ["Concerto - Mozart", "Five Bagatelles - Finzi", "Rubank"]
        },
@@ -28,7 +28,11 @@
          has_paid: true, 
          schedule: "Wednesdays: 5pm",
          stats: {
-             TBD (visible to teacher only)
+            accumulated_points: 23,
+            max_points: 50
+            preparation:
+            fundamentals:
+
          },
          repertoire: ["Concerto - Copland", "Six Bagatelles - Ligeti", "Klose 24"]
       },
